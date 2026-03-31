@@ -135,7 +135,7 @@ const songs = [
 
 const seedSongs = async () => {
 	try {
-		await mongoose.connect(process.env.MONGODB_URI || "mongodb+srv://joya:joya@cluster0.bfblsrb.mongodb");
+		await mongoose.connect(process.env.MONGODB_URI);
 
 		// Clear existing songs
 		await Song.deleteMany({});
