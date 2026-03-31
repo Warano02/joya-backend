@@ -7,7 +7,7 @@ config();
 
 const seedDatabase = async () => {
 	try {
-		await mongoose.connect(process.env.MONGODB_URI);
+		await mongoose.connect(process.env.MONGODB_URI || "mongodb+srv://joya:joya@cluster0.bfblsrb.mongodb");
 
 		// Clear existing data
 		await Album.deleteMany({});
